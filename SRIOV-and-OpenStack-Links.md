@@ -29,3 +29,9 @@ https://01.org/sites/default/files/page/intel_onp_server_reference_architecture_
 http://www.netdevconf.org/1.1/proceedings/slides/duyck-sr-iov-openstack.pdf
 
 http://www.intel.com/content/www/us/en/pci-express/pci-sig-sr-iov-primer-sr-iov-technology-paper.html
+
+https://www.usenix.org/legacy/event/wiov08/tech/full_papers/dong/dong_html/  Provides performance analysis info when using SR-IOV
+https://blogs.technet.microsoft.com/jhoward/2012/03/19/everything-you-wanted-to-know-about-sr-iov-in-hyper-v-part-6/ 
+http://www.netdevconf.org/1.1/proceedings/slides/duyck-sr-iov-openstack.pdf
+https://01.org/sites/default/files/page/intel_onp_server_reference_architecture_guide_v1.4.pdf
+https://wiki.openstack.org/wiki/PCI_passthrough_SRIOV_support
