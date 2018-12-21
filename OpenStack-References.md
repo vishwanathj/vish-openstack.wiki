@@ -19,3 +19,5 @@ https://www.slideshare.net/juet-y/sr-iovinteldebian
 https://01.org/sites/default/files/page/intel_onp_server_reference_architecture_guide_v1.4.pdf
 
 https://networkbuilders.intel.com/docs/CPU_Pinning_With_Openstack_nova.pdf
+
+https://thenewstack.io/solving-a-common-beginners-problem-when-pinging-from-an-openstack-instance/
